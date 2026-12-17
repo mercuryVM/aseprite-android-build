@@ -1,0 +1,19 @@
+# Only the publishing files are tracked. Toolchains, sources, APKs and private keys stay local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/android-env.ps1
+!/build-host.ps1
+!/build-native.ps1
+!/build.ps1
+!/compat.ps1
+!/fetch.ps1
+!/package.ps1
+!/prepare.ps1
+!/verify.ps1
+!/locale/
+/locale/*
+!/locale/CREDITOS.md
+!/locale/LICENSE.txt
+!/locale/pt_BR.ini
